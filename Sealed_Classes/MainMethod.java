@@ -11,5 +11,6 @@ public class MainMethod {
 		Bike bike = new Bike();
 		bike.start();
 		bike.bikeInfo();
+
 	}
 }
